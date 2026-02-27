@@ -1,0 +1,142 @@
+{
+  "settings": {
+    "CUSTOM_REGEXPS": {
+      "Anki X Markdown X MindMap": "",
+      "Basic": "",
+      "Basic (and reversed card)": "",
+      "Basic (optional reversed card)": "",
+      "Basic (type in the answer)": "",
+      "Cloze": "((?:.+\\n)*(?:.*{.*)(?:\\n(?:^.{1,3}$|^.{4}(?<!<!--).*))*)",
+      "Image Occlusion": "",
+      "Image Occlusion Enhanced": "",
+      "logseq-ankiModel": ""
+    },
+    "FILE_LINK_FIELDS": {
+      "Anki X Markdown X MindMap": "Question",
+      "Basic": "Front",
+      "Basic (and reversed card)": "Front",
+      "Basic (optional reversed card)": "Front",
+      "Basic (type in the answer)": "Front",
+      "Cloze": "Text",
+      "Image Occlusion": "Occlusion",
+      "Image Occlusion Enhanced": "ID (hidden)",
+      "logseq-ankiModel": "uuid-type"
+    },
+    "CONTEXT_FIELDS": {},
+    "FOLDER_DECKS": {
+      "Spring": ""
+    },
+    "FOLDER_TAGS": {
+      "Spring": ""
+    },
+    "Syntax": {
+      "Begin Note": "START",
+      "End Note": "END",
+      "Begin Inline Note": "STARTI",
+      "End Inline Note": "ENDI",
+      "Target Deck Line": "TARGET DECK",
+      "File Tags Line": "FILE TAGS",
+      "Delete Note Line": "DELETE",
+      "Frozen Fields Line": "FROZEN"
+    },
+    "Defaults": {
+      "Scan Directory": "",
+      "Tag": "from_obsidian",
+      "Deck": "Default",
+      "Scheduling Interval": 0,
+      "Add File Link": false,
+      "Add Context": false,
+      "CurlyCloze": true,
+      "CurlyCloze - Highlights to Clozes": false,
+      "ID Comments": true,
+      "Add Obsidian Tags": false
+    },
+    "IGNORED_FILE_GLOBS": [
+      "**/*.excalidraw.md"
+    ]
+  },
+  "Added Media": [],
+  "File Hashes": {
+    "Sample.md": "d6fb42341ed147fa621a9a0f2b5fa67f",
+    "Welcome.md": "5dce4937496ad2d20178a7578f1a1368",
+    "Spring/Spring AOP.md": "6e03f6b37a96fa3602595b455c6df9a0",
+    "Spring/Spring Cache.md": "093002b0071a5186662fac923be60983",
+    "Spring/Spring IoC-DI.md": "4b870a1cf267488347d5eb4222fd3731",
+    "Spring/Spring PSA.md": "c44789313b582b89414b6b009d4a473c",
+    "Design Principles.md": "3f42d2d08197c4828bc171efda908218",
+    "MSA(MicroServices Architecture).md": "d9d1f2f56c94b60f53f88d46f558a2d2",
+    "Spring/Spring Project.md": "aa6c68e005e3e0addc98afc776a2aefc",
+    "WebSocket.md": "ce11e39abc96aa30a14743f2ccacb4b6",
+    "Kafka.md": "3fb2ce4cf4d35c1be770348cb191d608",
+    "Protocol Buffers.md": "a484ccddb9c3b527adc1adf3ded4245f",
+    "AGENTS.md": "366ec41d28a212196d4172cca8bc0a4f",
+    "Web.md": "933f2f5cb2fa08d87dd94bb82d8ee3dc",
+    "Software Engineering.md": "3b4e7628b8692bd6a43a3ba758b9364d",
+    "Java.md": "78275353cc416f74c0863813c5d2906f",
+    "Design Patterns.md": "49614b1e65e2784b8e67475e5083bf76",
+    "Algorithms.md": "cadfea05d987bdaefe97973c78733fcc",
+    "Database.md": "da6923fb5e114ef0cfdf3a6918b99fe7",
+    "Networking.md": "06a09168ad7f87a3a79c9de08779adfe",
+    "Operating Systems.md": "e35199b310379f086c79c9fe4e819abb",
+    "Data Structures.md": "0ac4ef1f6549edcf390fa41f5e8f55cf",
+    "TODO.md": "5590cb22c1d37624c1bb252ce55a4666"
+  },
+  "fields_dict": {
+    "Anki X Markdown X MindMap": [
+      "Question",
+      "Mindmap",
+      "Answer",
+      "Detail",
+      "Code"
+    ],
+    "Basic": [
+      "Front",
+      "Back"
+    ],
+    "Basic (and reversed card)": [
+      "Front",
+      "Back"
+    ],
+    "Basic (optional reversed card)": [
+      "Front",
+      "Back",
+      "Add Reverse"
+    ],
+    "Basic (type in the answer)": [
+      "Front",
+      "Back"
+    ],
+    "Cloze": [
+      "Text",
+      "Back Extra"
+    ],
+    "Image Occlusion": [
+      "Occlusion",
+      "Image",
+      "Header",
+      "Back Extra",
+      "Comments"
+    ],
+    "Image Occlusion Enhanced": [
+      "ID (hidden)",
+      "Header",
+      "Image",
+      "Question Mask",
+      "Footer",
+      "Remarks",
+      "Sources",
+      "Extra 1",
+      "Extra 2",
+      "Answer Mask",
+      "Original Mask"
+    ],
+    "logseq-ankiModel": [
+      "uuid-type",
+      "uuid",
+      "Text",
+      "Extra",
+      "Breadcrumb",
+      "Config"
+    ]
+  }
+}
