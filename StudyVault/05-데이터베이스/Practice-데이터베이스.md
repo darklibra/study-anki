@@ -117,6 +117,8 @@ keywords: practice, database, SQL, index, transaction, normalization, NoSQL
 > - **2NF**: 1NF + **부분 함수 종속 제거**. 비PK 속성이 복합PK 전체에 종속해야 함. 예: (학번, 과목코드) PK에서 이름이 학번에만 종속 → 학생 테이블 분리
 >
 > - **3NF**: 2NF + **이행 함수 종속 제거**. 비PK → 비PK 종속 제거. 예: 학번→학과코드→학과명에서 학과 테이블 분리
+<!--ID: 1772556109858-->
+
 
 ---
 

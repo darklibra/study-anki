@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "TODO.md",
+                "file": "anki/Database.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "TODO"
+              "title": "Database"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "\"Protocol Buffers\"",
+                "query": "커버링",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -74,7 +74,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -172,30 +173,41 @@
   },
   "active": "144d11bf38da26e1",
   "lastOpenFiles": [
-    "Web.md",
-    "WebSocket.md",
-    "Algorithms.md",
-    "Computer Architecture.md",
-    "Database.md",
-    "Data Structures.md",
-    "AGENTS.md",
-    "Spring/Spring Project.md",
-    "Spring/Spring PSA.md",
-    "Operating Systems.md",
+    "anki/Protocol Buffers.md",
+    "anki/Operating Systems.md",
+    "anki/MSA(MicroServices Architecture).md",
+    "anki/Design Principles.md",
+    "anki/Computer Architecture.md",
+    "anki/Algorithms.md",
     "TODO.md",
-    "Design Patterns.md",
-    "Design Principles.md",
-    "Software Engineering.md",
-    "Java.md",
-    "Spring/Spring AOP.md",
-    "Networking.md",
-    "Protocol Buffers.md",
-    "MSA(MicroServices Architecture).md",
-    "Kafka.md",
-    "Spring/Spring Cache.md",
-    "Spring/Spring IoC-DI.md",
-    "Sample.md",
-    "Spring",
-    "Welcome.md"
+    "StudyVault/00-Dashboard/Exam-Traps.md",
+    "StudyVault/00-Dashboard/빠른-참조.md",
+    "StudyVault/00-Dashboard/MOC.md",
+    "StudyVault/05-데이터베이스/Practice-데이터베이스.md",
+    "StudyVault/05-데이터베이스/06-NoSQL.md",
+    "StudyVault/05-데이터베이스/05-DB설계-정규화.md",
+    "StudyVault/05-데이터베이스/04-효율적쿼리.md",
+    "StudyVault/05-데이터베이스/03-SQL.md",
+    "StudyVault/05-데이터베이스/02-RDBMS기본.md",
+    "StudyVault/05-데이터베이스/01-데이터베이스-개요.md",
+    "StudyVault/04-네트워크/Practice-네트워크.md",
+    "StudyVault/04-네트워크/07-프록시와-로드밸런싱.md",
+    "StudyVault/04-네트워크/06-응용계층-HTTP응용.md",
+    "StudyVault/04-네트워크/05-응용계층-HTTP기초.md",
+    "StudyVault/04-네트워크/04-전송계층-TCP-UDP.md",
+    "StudyVault/04-네트워크/03-네트워크계층-IP.md",
+    "StudyVault/04-네트워크/02-물리-데이터링크계층.md",
+    "StudyVault/04-네트워크/01-네트워크-개요.md",
+    "StudyVault/03-자료구조/Practice-자료구조.md",
+    "StudyVault/05-데이터베이스",
+    "StudyVault/04-네트워크",
+    "StudyVault/03-자료구조",
+    "StudyVault/02-운영체제",
+    "StudyVault/01-컴퓨터구조",
+    "StudyVault/00-Dashboard",
+    "StudyVault",
+    "source/이것이 취업을 위한 컴퓨터 과학이다 with CS 기술 면접.pdf",
+    "local/github",
+    "local"
   ]
 }

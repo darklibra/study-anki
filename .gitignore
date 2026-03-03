@@ -1,2 +1,4 @@
 source/
 local/
+.DS_Store
+.serena/
