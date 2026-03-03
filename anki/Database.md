@@ -87,3 +87,35 @@ CAP 정리에서 분산 시스템은 {1:Consistency(일관성), Availability(가
 <!--ID: 1772457439875-->
 
 
+
+{1:Dirty Read}는 미커밋 데이터를 읽는 것으로 {2:READ COMMITTED}부터 방지된다. {3:Non-Repeatable Read}는 같은 행 재조회 시 값이 달라지는 것으로 {4:REPEATABLE READ}부터 방지된다.
+<!--ID: 1772556109913-->
+
+
+{1:Phantom Read}는 같은 조건 재조회 시 INSERT/DELETE로 행 수가 달라지는 것으로 {2:SERIALIZABLE}만 완전 방지한다. MySQL InnoDB는 {3:MVCC}로 REPEATABLE READ에서도 Phantom Read를 대부분 방지하지만 표준 기준으로는 REPEATABLE READ에서 발생 가능하다.
+<!--ID: 1772556109915-->
+
+
+`WHERE id NOT IN (서브쿼리)`에서 서브쿼리 결과에 {1:NULL이 포함되면 모든 비교가 UNKNOWN이 되어 결과가 빈 집합}이 된다. 해결: {2:NOT EXISTS}를 사용하거나 서브쿼리에 `WHERE 컬럼 IS NOT NULL` 추가.
+<!--ID: 1772556109918-->
+
+
+ORM의 N+1 문제는 목록 1번 조회 후 각 항목에 대해 {1:N번 추가 쿼리}가 실행되는 것이다. JPA에서 `@OneToMany` 기본값은 {2:LAZY Loading}이어서 발생하며, `{3:fetch join}` 또는 `@EntityGraph`로 한 번의 JOIN으로 해결한다.
+<!--ID: 1772556109921-->
+
+
+{1:커버링 인덱스}는 쿼리에 필요한 모든 컬럼이 인덱스에 포함돼 {2:테이블 접근 없이} 인덱스만으로 결과를 반환한다. EXPLAIN에서 `{3:Extra: Using index}`가 표시되면 적용된 것이며, `SELECT *`은 인덱스에 없는 컬럼을 요구해 커버링이 무너진다.
+<!--ID: 1772556109924-->
+
+
+SQL 논리적 실행 순서는 {1:FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY → LIMIT}이다. SELECT가 늦게 실행되므로 {2:WHERE에서 SELECT alias 사용이 불가}하며, 집계 함수 조건은 {3:HAVING}에서만 사용 가능하다.
+<!--ID: 1772556109927-->
+
+
+역정규화(Denormalization)는 {1:JOIN 감소와 조회 성능}을 위해 중복 데이터를 의도적으로 추가한다. 적용 기준: {2:읽기가 쓰기보다 압도적으로 많고 JOIN이 성능 병목으로 측정·확인}됐을 때만 적용한다. 단점: {3:갱신 이상(Update Anomaly)} 가능성과 쓰기 성능 저하.
+<!--ID: 1772556109929-->
+
+
+`RANK() OVER (PARTITION BY dept ORDER BY salary DESC)`에서 동점자는 {1:같은 순위}를 받고 다음 순위를 건너뛴다. `{2:DENSE_RANK()}`는 건너뜀 없는 연속 순위, `{3:ROW_NUMBER()}`는 동점 관계없이 고유 번호를 부여한다. `PARTITION BY`는 GROUP BY와 달리 {4:행을 유지한 채 그룹별 집계}를 계산한다.
+<!--ID: 1772556109932-->
+

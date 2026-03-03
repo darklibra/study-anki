@@ -93,3 +93,27 @@ HTTPS는 HTTP에 {1:TLS(Transport Layer Security)} 레이어를 추가해 암호
 <!--ID: 1772457439720-->
 
 
+
+{1:401 Unauthorized}는 인증 정보가 없거나 유효하지 않을 때(로그인 필요), {2:403 Forbidden}은 인증됐으나 해당 자원 접근 권한이 없을 때 반환한다. 아이러니하게도 401의 공식 이름은 Unauthorized이지만 실제 의미는 {3:Unauthenticated(미인증)}이다.
+<!--ID: 1772556109983-->
+
+
+쿠키의 {1:HttpOnly} 속성은 JS `document.cookie` 접근을 차단해 XSS를 방지하고, {2:SameSite=Strict}는 외부 사이트 요청 시 쿠키 미전송으로 CSRF를 방지한다. {3:Secure} 속성은 {4:HTTPS 연결에서만 쿠키가 전송}되도록 강제한다.
+<!--ID: 1772556109988-->
+
+
+CORS는 브라우저의 {1:SOP(Same-Origin Policy)} 때문에 발생하며, 출처(Origin)는 {2:scheme + host + port} 조합이다. 서버는 `{3:Access-Control-Allow-Origin}` 응답 헤더로 허용 출처를 지정하며, 단순하지 않은 요청 전 브라우저는 {4:OPTIONS 메서드로 Preflight}를 보낸다.
+<!--ID: 1772556109991-->
+
+
+IPv4는 {1:32비트}(약 43억 개), IPv6는 {2:128비트}(사실상 무한)이다. IPv6는 헤더가 {3:고정 40바이트}로 단순화됐고 체크섬을 제거했으며, {4:NAT 없이} 모든 기기에 공인 주소 부여가 가능하다.
+<!--ID: 1772556109993-->
+
+
+WebSocket은 HTTP `{1:Upgrade}` 요청→서버 `{2:101 Switching Protocols}` 응답으로 연결 수립 후 {3:양방향 전이중(Full-Duplex)} 통신이 지속된다. HTTP와 달리 {4:서버가 클라이언트 요청 없이 데이터를 푸시}할 수 있어 채팅·실시간 알림에 사용된다.
+<!--ID: 1772556109996-->
+
+
+TCP 4-way 종료에서 마지막 ACK를 보낸 쪽이 {1:TIME_WAIT} 상태로 진입해 {2:2MSL} 동안 대기한다. 목적: (1) 마지막 ACK 유실 시 상대방 FIN 재전송에 응답, (2) 포트 재사용 시 {3:이전 연결의 지연 패킷}이 새 연결에 섞이는 것 방지.
+<!--ID: 1772556109998-->
+
