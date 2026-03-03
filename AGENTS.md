@@ -32,6 +32,28 @@
 | `Spring/` 폴더 | IoC/DI 라이프사이클, AOP 위빙, PSA 추상화, 캐시 어노테이션, 멀티 모듈 프로젝트 지침 | 패턴 이론을 실제 구현 이야기로 연결한다. 예: Saga 이론 ↔ Spring Cloud Stream 구성 파일. |
 | `Design Principles.md` | 덱 메타데이터만 존재 | SOLID, 6.033식 설계 원칙을 추가해 고수준 지침 덱을 완성한다. |
 
+## TARGET DECK 매핑
+
+| StudyVault 섹션 패턴 | TARGET DECK | anki/ 파일 |
+|---------------------|-------------|-----------|
+| `*Network*` / `*네트워크*` | `Networking.Core` | `Networking.md` |
+| `*OS*` / `*운영체제*` / `*OperatingSystem*` | `OperatingSystem.Core` | `Operating Systems.md` |
+| `*Database*` / `*데이터베이스*` | `Database.Core` | `Database.md` |
+| `*Java*` | `Java` | `Java.md` |
+| `*Spring*` | `Spring::Core` | `Spring/Spring Project.md` |
+| `*Algorithm*` / `*알고리즘*` | `Algorithm.Core` | `Algorithms.md` |
+| `*DataStructure*` / `*자료구조*` | `DataStructure.TechInterview` | `Data Structures.md` |
+| `*ComputerArch*` / `*컴퓨터구조*` | `ComputerArchitecture.Core` | `Computer Architecture.md` |
+| `*Kafka*` | `Kafka` | `Kafka.md` |
+| `*MSA*` / `*마이크로서비스*` | `MSA` | `MSA(MicroServices Architecture).md` |
+| `*Web*` | `Web` | `Web.md` |
+| `*WebSocket*` | `WebSocket` | `WebSocket.md` |
+| `*DesignPattern*` / `*디자인패턴*` | `DesignPattern` | `Design Patterns.md` |
+| `*DesignPrinciple*` / `*설계원칙*` | `DesignPrinciple` | `Design Principles.md` |
+| `*ProtocolBuffer*` / `*Protobuf*` | `ProtocolBuffers` | `Protocol Buffers.md` |
+| `*SoftwareEngineering*` / `*소프트웨어공학*` | `SoftwareEngineering` | `Software Engineering.md` |
+| 신규 섹션 | 섹션 폴더명 그대로 | 신규 파일 생성 |
+
 ## Vault 운영법 (Obsidian ↔ Anki)
 1. **사전 준비**: Obsidian, _Obsidian to Anki_ 커뮤니티 플러그인(또는 동등한 Markdown→Anki 도구), Anki 데스크톱, AnkiConnect(기본 포트 8765)를 설치한다.
 2. **폴더 구조**: 이 저장소 루트를 Obsidian 볼트로 연 뒤, `Spring/` 같은 하위 폴더를 주제별 덱에 매핑한다. 별도의 빌드 시스템은 없고 파일 싱크만 존재한다.
@@ -71,3 +93,39 @@
 5. 병합 전 `git status`로 Markdown 외 산출물이 없는지 확인한다.
 
 > 이 볼트를 살아있는 Problem Set 동반자라고 생각하라. 폭넓게 읽고, 간결하게 증류하며, 모든 편집을 복습에 바로 투입할 준비가 된 상태로 유지하라.
+
+---
+
+## Tutor Skills (AI 학습 자동화)
+
+이 볼트는 `.claude/skills/` 에 세 가지 AI Skill이 설치되어 있다.
+
+| Skill | 호출 예시 | 역할 |
+|-------|----------|------|
+| `tutor-setup` | "source/ 폴더 PDF로 StudyVault 만들어줘" | PDF·문서 → Obsidian StudyVault 생성 (개념 노트 + 연습 문제) |
+| `tutor` | "퀴즈 시작해줘" | StudyVault 기반 인터랙티브 퀴즈 — 진단·약점 드릴·섹션 선택 |
+| `tutor-anki` | "Anki 카드 만들어줘" | StudyVault Practice-*.md → `anki/` cloze 카드 병합 |
+
+### 학습 사이클
+
+**Standard Path** (퀴즈 → 오답 카드화)
+```
+tutor-setup → Obsidian 노트 읽기 → tutor 퀴즈 → 약점 복습 → tutor-anki (🔴 오답 우선)
+```
+
+**Direct Path** (StudyVault → 일괄 카드화)
+```
+tutor-setup → tutor-anki (전체 Practice-*.md 변환) → Obsidian to Anki Export
+```
+
+### tutor-setup 사용 준비
+
+- `source/` 폴더에 PDF·텍스트 파일을 넣고 "StudyVault 만들어줘"라고 요청한다.
+- PDF는 `pdftotext`(macOS: `brew install poppler`)가 필요하다.
+- 생성 결과: `StudyVault/00-Dashboard/`, `01-섹션/` … 구조의 개념 노트 + 연습 문제.
+
+### tutor-anki 변환 규칙 요약
+
+- `[!answer]-` 블록의 **굵은 텍스트·핵심 수치** 만 `{1:...}` 블랭크로 변환.
+- 기존 `<!--ID: ...-->` 절대 수정 금지 — 신규 카드는 ID 없이 추가.
+- 변환 전 미리보기 확인 필수; 기존 파일은 덮어쓰지 않고 뒤에 병합.
