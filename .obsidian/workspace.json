@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Algorithms.md",
+                "file": "TODO.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Algorithms"
+              "title": "TODO"
             }
           }
         ]
@@ -172,16 +172,17 @@
   },
   "active": "144d11bf38da26e1",
   "lastOpenFiles": [
+    "Web.md",
+    "WebSocket.md",
+    "Algorithms.md",
+    "Computer Architecture.md",
     "Database.md",
     "Data Structures.md",
-    "Algorithms.md",
     "AGENTS.md",
     "Spring/Spring Project.md",
     "Spring/Spring PSA.md",
     "Operating Systems.md",
     "TODO.md",
-    "WebSocket.md",
-    "Web.md",
     "Design Patterns.md",
     "Design Principles.md",
     "Software Engineering.md",
