@@ -74,8 +74,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -171,8 +170,12 @@
       "obsidian-to-anki-plugin:Obsidian_to_Anki - Scan Vault": false
     }
   },
-  "active": "144d11bf38da26e1",
+  "active": "67d12994851e88a4",
   "lastOpenFiles": [
+    "source/실전 카프카 개발부터 운영까지.pdf",
+    "source/실전 아파치 카프카.pdf",
+    "anki/Software Architecture.md",
+    "anki/System Design.md",
     "StudyVault/08-소프트웨어아키텍처/Practice-소프트웨어아키텍처.md",
     "StudyVault/08-소프트웨어아키텍처/07-아키텍처-결정과-거버넌스.md",
     "StudyVault/08-소프트웨어아키텍처/06-아키텍처-스타일-분산.md",
@@ -196,9 +199,6 @@
     "StudyVault/06-시스템설계/06-뉴스피드와-채팅.md",
     "StudyVault/06-시스템설계/05-웹크롤러-알림시스템.md",
     "StudyVault/06-시스템설계/04-고유ID-URL단축기.md",
-    "StudyVault/06-시스템설계/03-안정해시와-키값저장소.md",
-    "StudyVault/06-시스템설계/02-처리율제한-알고리즘.md",
-    "StudyVault/06-시스템설계/01-규모확장성-기초.md",
     "StudyVault/08-소프트웨어아키텍처",
     "StudyVault/07-Java",
     "StudyVault/06-시스템설계",
@@ -207,7 +207,6 @@
     "source/소프트웨어 아키텍처 The Hard Parts.pdf",
     "source/소프트웨어 아키텍처 101.pdf",
     "source/애자일 - 소프트웨어 아키텍트의 길.pdf",
-    "source/가상 면접 사례로 배우는 대규모 시스템 설계 기초 2.pdf",
-    "source/기본기가 탄탄한 자바 개발자.pdf"
+    "source/가상 면접 사례로 배우는 대규모 시스템 설계 기초 2.pdf"
   ]
 }

@@ -119,3 +119,11 @@ SQL 논리적 실행 순서는 {1:FROM → WHERE → GROUP BY → HAVING → SEL
 `RANK() OVER (PARTITION BY dept ORDER BY salary DESC)`에서 동점자는 {1:같은 순위}를 받고 다음 순위를 건너뛴다. `{2:DENSE_RANK()}`는 건너뜀 없는 연속 순위, `{3:ROW_NUMBER()}`는 동점 관계없이 고유 번호를 부여한다. `PARTITION BY`는 GROUP BY와 달리 {4:행을 유지한 채 그룹별 집계}를 계산한다.
 <!--ID: 1772556109932-->
 
+
+DB 데드락 발생 시 DBMS는 {1:대기 그래프에서 사이클을 탐지}하고 비용이 낮은 트랜잭션을 {2:Victim으로 선택해 롤백}한다. 애플리케이션은 {3:재시도 로직(Retry)}을 구현해야 데드락으로 인한 실패를 자동 복구할 수 있다.
+<!--ID: 1772634131357-->
+
+
+은행 시스템처럼 {1:강한 일관성(ACID)과 복잡한 JOIN}이 필요하면 RDBMS, 채팅·IoT처럼 {2:높은 쓰기 처리량과 수평 확장}이 필요하면 Cassandra(AP·칼럼 패밀리), 상품 카탈로그처럼 {3:유연한 스키마}가 필요하면 MongoDB(Document DB)를 선택한다.
+<!--ID: 1772634131358-->
+
