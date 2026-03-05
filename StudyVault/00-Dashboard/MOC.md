@@ -150,6 +150,54 @@ source_pdf: 이것이 취업을 위한 컴퓨터 과학이다 with CS 기술 면
 | [[../11-애자일아키텍처/04-품질속성-린거버넌스\|품질 속성과 린 거버넌스]] ★★ | QAS, CAP 이론, ATAM, SARM, C4 모델, 골디락스 거버넌스, 가치 흐름 |
 | [[../11-애자일아키텍처/Practice-애자일아키텍처\|Practice 애자일아키텍처]] | 15문제 |
 
+### 12 — Spring 기초
+
+> 출처: 스프링 인 액션 5판 + 전문가를 위한 스프링5
+
+| 파일 | 핵심 키워드 |
+|------|-----------|
+| [[../12-Spring기초/01-Spring-Web-MVC\|Spring Web MVC]] ★★★ | @Controller vs @RestController, DispatcherServlet, Thymeleaf, Validation |
+| [[../12-Spring기초/02-Spring-Data-JPA\|Spring Data JPA]] ★★★ | JpaRepository, @Query, @Transactional, N+1, Auditing |
+| [[../12-Spring기초/03-Spring-Config-Testing\|Spring 설정과 테스트]] ★★★ | PropertySource, @ConfigurationProperties, Profile, @SpringBootTest, MockMvc |
+| [[../12-Spring기초/04-Spring-REST-Messaging\|REST & 메시징]] ★★ | RestTemplate vs WebClient, Mono/Flux, JMS·RabbitMQ·Kafka 비교 |
+| [[../12-Spring기초/05-Spring-AOP\|Spring AOP]] ★★★ | @Around, Pointcut, JDK Proxy vs CGLIB, self-invocation 문제 |
+| [[../12-Spring기초/Practice-Spring기초\|Practice Spring기초]] | 10문제 |
+
+### 13 — Spring Cloud MSA
+
+> 출처: 스프링으로 하는 마이크로서비스 구축
+
+| 파일 | 핵심 키워드 |
+|------|-----------|
+| [[../13-Spring클라우드-MSA/01-MSA-기초-SpringBoot\|MSA 기초와 Spring Boot]] ★★★ | 모놀리식 vs MSA, C4 모델, 동기/비동기 통신 |
+| [[../13-Spring클라우드-MSA/02-서비스디스커버리-Eureka\|서비스 디스커버리 (Eureka)]] ★★★ | Eureka 아키텍처, @LoadBalanced, Self-Preservation |
+| [[../13-Spring클라우드-MSA/03-게이트웨이-구성관리\|게이트웨이 & 구성 관리]] ★★★ | Route/Predicate/Filter, JWT GlobalFilter, Config Server, @RefreshScope |
+| [[../13-Spring클라우드-MSA/04-탄력성-Resilience4j\|탄력성 (Resilience4j)]] ★★★ | Circuit Breaker, Retry, RateLimiter, TimeLimiter, Bulkhead |
+| [[../13-Spring클라우드-MSA/05-분산추적-Docker-K8s\|분산 추적 & 컨테이너]] ★★ | Zipkin, EFK, Dockerfile, K8s YAML, Helm |
+| [[../13-Spring클라우드-MSA/Practice-SpringMSA\|Practice SpringMSA]] | 11문제 |
+
+### 14 — Spring Security
+
+> 출처: 스프링 시큐리티 인 액션
+
+| 파일 | 핵심 키워드 |
+|------|-----------|
+| [[../14-Spring시큐리티/01-인증-아키텍처\|인증 아키텍처]] ★★★ | SecurityFilterChain, AuthenticationProvider, UserDetailsService, PasswordEncoder |
+| [[../14-Spring시큐리티/02-권한부여-OAuth2\|권한부여 & OAuth2]] ★★★ | @PreAuthorize, @PostAuthorize, Authorization Code + PKCE, JWT |
+| [[../14-Spring시큐리티/03-필터체인-고급\|필터체인 고급]] ★★★ | OncePerRequestFilter, CSRF, CORS, Session, Security Headers |
+| [[../14-Spring시큐리티/Practice-Spring시큐리티\|Practice Spring시큐리티]] | 10문제 |
+
+### 15 — Spring Batch
+
+> 출처: 스프링배치 완벽가이드
+
+| 파일 | 핵심 키워드 |
+|------|-----------|
+| [[../15-Spring배치/01-배치-아키텍처\|배치 아키텍처]] ★★★ | Job, Step, JobInstance, JobExecution, ExecutionContext, JobRepository |
+| [[../15-Spring배치/02-Chunk-기반-처리\|Chunk 기반 처리]] ★★★ | ItemReader, ItemProcessor, ItemWriter, Skip, Retry |
+| [[../15-Spring배치/03-Job-Flow-확장\|Job Flow & 확장]] ★★★ | 조건부 실행, Multi-threaded Step, Partitioning, Remote Chunking |
+| [[../15-Spring배치/Practice-Spring배치\|Practice Spring배치]] | 9문제 |
+
 ---
 
 ## 📝 Practice Notes
@@ -167,7 +215,11 @@ source_pdf: 이것이 취업을 위한 컴퓨터 과학이다 with CS 기술 면
 | 아키텍처 하드파트 | 15 | [[../09-아키텍처하드파트/Practice-아키텍처하드파트\|Practice]] |
 | 카프카 | 15 | [[../10-카프카/Practice-카프카\|Practice]] |
 | 애자일 아키텍처 | 15 | [[../11-애자일아키텍처/Practice-애자일아키텍처\|Practice]] |
-| **합계** | **175** | |
+| Spring 기초 | 10 | [[../12-Spring기초/Practice-Spring기초\|Practice]] |
+| Spring Cloud MSA | 11 | [[../13-Spring클라우드-MSA/Practice-SpringMSA\|Practice]] |
+| Spring Security | 10 | [[../14-Spring시큐리티/Practice-Spring시큐리티\|Practice]] |
+| Spring Batch | 9 | [[../15-Spring배치/Practice-Spring배치\|Practice]] |
+| **합계** | **215** | |
 
 ---
 
@@ -193,6 +245,9 @@ source_pdf: 이것이 취업을 위한 컴퓨터 과학이다 with CS 기술 면
 | `#software-architecture` | 소프트웨어 아키텍처 |
 | `#kafka` | 아파치 카프카 |
 | `#agile` | 애자일 아키텍처 |
+| `#spring-security` | Spring Security |
+| `#spring-batch` | Spring Batch |
+| `#spring-cloud` | Spring Cloud MSA |
 | `#practice` | 연습 문제 |
 | `#moc` | 목차/대시보드 |
 

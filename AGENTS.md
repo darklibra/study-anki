@@ -129,3 +129,9 @@ tutor-setup → tutor-anki (전체 Practice-*.md 변환) → Obsidian to Anki Ex
 - `[!answer]-` 블록의 **굵은 텍스트·핵심 수치** 만 `{1:...}` 블랭크로 변환.
 - 기존 `<!--ID: ...-->` 절대 수정 금지 — 신규 카드는 ID 없이 추가.
 - 변환 전 미리보기 확인 필수; 기존 파일은 덮어쓰지 않고 뒤에 병합.
+
+## Codex CLI 연동 메모
+- Codex CLI는 `.codex/skills/<skill>` 경로를 뒤져 스킬을 나열하므로, Claude용 스킬 원본(`.claude/skills/tutor`, `tutor-anki`, `tutor-setup`)을 그대로 재사용하되 `.codex/skills` 아래에 상대경로 심볼릭 링크로 연결한다.
+- 루트에서 `mkdir -p .codex/skills` → `ln -s ../.claude/skills/tutor .codex/skills/tutor` (세 스킬 각각 반복) 순서로 구성하면 저장소 위치가 바뀌어도 링크가 유지된다.
+- 링크 정상 여부는 `ls -l .codex/skills`와 `readlink .codex/skills/<skill>`로 즉시 검증하고, Codex CLI의 스킬 나열 명령으로 중복 설치 없이 잘 인식되는지 확인한다.
+- 새 스킬을 추가할 때는 `.claude/skills`에 먼저 원본을 두고, 같은 이름의 링크를 `.codex/skills`에 만들어 두 체계가 자동 동기화되도록 한다. 링크가 깨지면 `ln -sf ../.claude/skills/<skill> .codex/skills/<skill>`으로 재연결한다.

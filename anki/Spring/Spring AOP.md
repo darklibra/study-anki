@@ -92,5 +92,8 @@ Spring AOP는 {1:public, protected} 만 적용되며, {1:private, final 클래�
 <!--ID: 1772211012815-->
 
 
+Self-Invocation 문제를 피하려면 횡단 관심사를 {1:별도 Bean으로 분리해 그 빈을 주입}하거나, 불가피할 때 {2:ApplicationContext에서 자신의 프록시 빈을 주입해 self.validate()}처럼 호출해야 한다. `this.method()` 호출은 여전히 원본 객체를 타므로 {3:@Transactional/@Cacheable 같은 AOP가 적용되지 않는다}.
+<!--ID: 1772688185893-->
+
 
 
