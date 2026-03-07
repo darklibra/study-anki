@@ -198,6 +198,19 @@ source_pdf: 이것이 취업을 위한 컴퓨터 과학이다 with CS 기술 면
 | [[../15-Spring배치/03-Job-Flow-확장\|Job Flow & 확장]] ★★★ | 조건부 실행, Multi-threaded Step, Partitioning, Remote Chunking |
 | [[../15-Spring배치/Practice-Spring배치\|Practice Spring배치]] | 9문제 |
 
+### 16 — 클린 아키텍처 (Part 2–6)
+
+> 출처: 클린 아키텍처 (로버트 C. 마틴), 집중 범위: Part 2~6
+
+| 파일 | 핵심 키워드 |
+|------|-----------|
+| [[../16-클린아키텍처/01-프로그래밍-패러다임과-불변성\|프로그래밍 패러다임과 불변성]] ★★ | 구조적/객체 지향/함수형, 불변성, 이벤트 소싱 |
+| [[../16-클린아키텍처/02-SOLID-설계-원칙\|SOLID 설계 원칙]] ★★★ | SRP, OCP, LSP, ISP, DIP, 액터 분리 |
+| [[../16-클린아키텍처/03-컴포넌트-응집과-결합\|컴포넌트 응집과 결합]] ★★★ | REP·CCP·CRP, ADP·SDP·SAP, 배포 경계 |
+| [[../16-클린아키텍처/04-클린-아키텍처-경계와-정책\|클린 아키텍처 경계와 정책]] ★★★ | 의존성 규칙, 경계, 험블 객체, 서비스화 전략 |
+| [[../16-클린아키텍처/05-세부사항과-패키징-패턴\|세부사항과 패키징 패턴]] ★★ | DB/웹/프레임워크 = 세부사항, 패키징 비교 |
+| [[../16-클린아키텍처/Practice-클린아키텍처\|Practice 클린 아키텍처]] | 10문제 (6R·2A·2An) |
+
 ---
 
 ## 📝 Practice Notes
@@ -219,7 +232,8 @@ source_pdf: 이것이 취업을 위한 컴퓨터 과학이다 with CS 기술 면
 | Spring Cloud MSA | 11 | [[../13-Spring클라우드-MSA/Practice-SpringMSA\|Practice]] |
 | Spring Security | 10 | [[../14-Spring시큐리티/Practice-Spring시큐리티\|Practice]] |
 | Spring Batch | 9 | [[../15-Spring배치/Practice-Spring배치\|Practice]] |
-| **합계** | **215** | |
+| 클린 아키텍처 | 10 | [[../16-클린아키텍처/Practice-클린아키텍처\|Practice 클린 아키텍처]] |
+| **합계** | **225** | |
 
 ---
 
@@ -248,6 +262,12 @@ source_pdf: 이것이 취업을 위한 컴퓨터 과학이다 with CS 기술 면
 | `#spring-security` | Spring Security |
 | `#spring-batch` | Spring Batch |
 | `#spring-cloud` | Spring Cloud MSA |
+| `#clean-architecture` | Clean Architecture (Part 2–6) |
+| `#programming-paradigm` | 구조적/객체지향/함수형 규율 |
+| `#solid-principles` | SRP/OCP/LSP/ISP/DIP 면접 대비 |
+| `#component-principles` | REP/CCP/CRP & ADP/SDP/SAP |
+| `#architecture-boundary` | 의존성 규칙·경계·선택권 전략 |
+| `#implementation-detail` | 세부사항·패키징 패턴 |
 | `#practice` | 연습 문제 |
 | `#moc` | 목차/대시보드 |
 
@@ -259,7 +279,7 @@ source_pdf: 이것이 취업을 위한 컴퓨터 과학이다 with CS 기술 면
 
 > 틀린 문제나 헷갈리는 개념을 여기에 기록하세요.
 
-- [ ] 추가 예정...
+- [ ] 경계 선택권을 업무 속도와 연결해서 설명하기 → [[../16-클린아키텍처/04-클린-아키텍처-경계와-정책\|클린 아키텍처 경계와 정책]] → [[Exam-Traps#클린 아키텍처 함정]]
 
 ---
 

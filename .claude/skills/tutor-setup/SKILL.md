@@ -43,9 +43,18 @@ On invocation, detect mode automatically:
 
 ### Phase D1: Source Discovery & Extraction
 
-1. **Auto-scan CWD** for `**/*.pdf`, `**/*.txt`, `**/*.md`, `**/*.html`, `**/*.epub` (exclude `node_modules/`, `.git/`, `dist/`, `build/`, `StudyVault/`). Present for user confirmation.
-   > **Vault override**: If a `source/` folder exists in CWD, scan **only** `source/` instead of all of CWD.
-2. **Extract text (MANDATORY tools)**:
+1. **Prompt user for source path** — ask: "처리할 소스를 입력하세요 (파일 경로 또는 폴더 경로):"
+   - Resolve `~` and convert to CWD-relative path via `realpath`. Re-prompt if path is outside CWD or does not exist.
+   - **File input**: allowed extensions are `.pdf`, `.txt`, `.md`, `.html`, `.epub`. If extension is not in this list, inform the user and re-prompt.
+   - **Folder input**: glob `{folder}/**/*.{pdf,txt,md,html,epub}` (exclude `node_modules/`, `.git/`, `dist/`, `build/`, `StudyVault/`). If 0 files found, re-prompt. Otherwise display the file list and ask for confirmation.
+2. **Check `.scaned_files`** (CWD root) before processing each file — create if absent.
+   > **`.scaned_files` format** — JSON with an `entries` array. Each entry: `relative_path`, `file_size_bytes`, `processed_at` (ISO 8601 UTC), `vault_output`, `status` (`completed` / `partial`).
+   - If the file's `relative_path` exists in entries, warn the user:
+     > "⚠️ 이미 처리된 파일입니다 — 경로: `{path}`, 처리일: `{date}`, 출력: `{vault}`. 다시 처리하시겠습니까? (y/n)"
+   - **y** → proceed (entry will be overwritten after processing). **n** → skip.
+   - **Folder batch**: if some files are already processed, offer: 신규만 처리 (y) / 전체 재처리 (a) / 취소 (n).
+   - If `.scaned_files` is corrupted (JSON parse failure), warn the user, reset the file, and continue as if no history exists.
+3. **Extract text (MANDATORY tools)**:
    - **PDF → `pdftotext` CLI ONLY** (run via Bash tool). NEVER use the Read tool directly on PDF files — it renders pages as images and wastes 10-50x more tokens. Convert to `.txt` first, then Read the `.txt` file.
      ```bash
      pdftotext "source.pdf" "/tmp/source.txt"
@@ -53,8 +62,8 @@ On invocation, detect mode automatically:
    - If `pdftotext` is not installed, install it first: `brew install poppler` (macOS) or `apt-get install poppler-utils` (Linux).
    - URL → WebFetch
    - Other formats (`.md`, `.txt`, `.html`) → Read directly.
-3. **Read extracted `.txt` files** — understand scope, structure, depth. Work exclusively from the converted text, never from the raw PDF.
-4. **Source Content Mapping (MANDATORY for multi-file sources)**:
+4. **Read extracted `.txt` files** — understand scope, structure, depth. Work exclusively from the converted text, never from the raw PDF.
+5. **Source Content Mapping (MANDATORY for multi-file sources)**:
    - Read **cover page + TOC + 3+ sample pages from middle/end** for EVERY source file
    - **NEVER assume content from filename** — file numbering often ≠ chapter numbering
    - Build verified mapping: `{ source_file → actual_topics → page_ranges }`
@@ -63,6 +72,7 @@ On invocation, detect mode automatically:
    > ⚠️ **Verification basis: TOC + partial page sample (≤3 pages per file)**
    > This mapping is partially verified — not exhaustively checked.
    > If content mismatches are found during D6/D7, report immediately and revise the mapping.
+6. **Update `.scaned_files`** after each file's vault output is written — overwrite existing entry or append new one. Set `status: "completed"` on success, `status: "partial"` if interrupted. If CWD is not writable, warn but do not abort.
 
 ### Phase D2: Content Analysis
 
