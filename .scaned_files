@@ -6,6 +6,13 @@
       "processed_at": "2026-03-07T03:45:44Z",
       "vault_output": "StudyVault/16-클린아키텍처",
       "status": "completed"
+    },
+    {
+      "relative_path": "source/Patterns of Distributed Systems.pdf",
+      "file_size_bytes": 11491331,
+      "processed_at": "2026-03-07T16:02:37Z",
+      "vault_output": "StudyVault/17-분산시스템패턴",
+      "status": "completed"
     }
   ]
 }
