@@ -55,7 +55,8 @@ Before reporting completion, verify every item in the relevant mode's section. F
 - [ ] Exam Traps ↔ Concept notes bidirectionally linked
 
 ### CWD Boundary
-- [ ] No source files accessed outside CWD
+- [ ] No source files accessed outside CWD unless the user explicitly provided that file/folder path
+- [ ] When a user-provided external path is used, access stays within that selected source root only
 - [ ] No absolute file paths in notes or frontmatter
 - [ ] External URLs accessed only via WebFetch, not file paths
 
@@ -101,6 +102,7 @@ Before reporting completion, verify every item in the relevant mode's section. F
 - [ ] Exercises link back to the modules they cover
 
 ### CWD Boundary
-- [ ] No references to files outside the project directory
+- [ ] No references to files outside the active project directory, unless they come from a user-explicit input root
+- [ ] When a user-provided external path is used, scanning stays within that selected project root only
 - [ ] All file paths in notes are relative to project root
 - [ ] No hardcoded absolute paths

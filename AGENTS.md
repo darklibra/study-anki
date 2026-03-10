@@ -34,7 +34,7 @@
 
 ## TARGET DECK 매핑
 
-| StudyVault 섹션 패턴 | TARGET DECK | anki/ 파일 |
+| StudyVault 섹션 패턴 | TARGET DECK | Anki/ 파일 |
 |---------------------|-------------|-----------|
 | `*Network*` / `*네트워크*` | `Networking.Core` | `Networking.md` |
 | `*OS*` / `*운영체제*` / `*OperatingSystem*` | `OperatingSystem.Core` | `Operating Systems.md` |
@@ -104,7 +104,7 @@
 |-------|----------|------|
 | `tutor-setup` | "source/ 폴더 PDF로 StudyVault 만들어줘" | PDF·문서 → Obsidian StudyVault 생성 (개념 노트 + 연습 문제) |
 | `tutor` | "퀴즈 시작해줘" | StudyVault 기반 인터랙티브 퀴즈 — 진단·약점 드릴·섹션 선택 |
-| `tutor-anki` | "Anki 카드 만들어줘" | StudyVault Practice-*.md → `anki/` cloze 카드 병합 |
+| `tutor-anki` | "Anki 카드 만들어줘" | StudyVault Practice-*.md → `Anki/` cloze 카드 병합 |
 
 ### 학습 사이클
 

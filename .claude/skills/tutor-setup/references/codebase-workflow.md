@@ -1,7 +1,9 @@
 # Codebase Mode — Onboarding Vault Workflow
 
 > Generates a StudyVault that helps new developers understand and navigate a source code project.
-> All scanning and output MUST stay within CWD.
+> By default, scanning and output stay within CWD.
+> If the user explicitly provides a file path or folder path, treat that resolved path as the effective input project root for scanning. Do not scan outside that user-designated root.
+> Generated vault output still stays in CWD unless the user explicitly asks for a different destination.
 
 ## Phase C1: Project Exploration
 

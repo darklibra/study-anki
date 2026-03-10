@@ -5,7 +5,7 @@ Google, Meta, Naver 급 면접을 준비하는 EECS 관점의 CS 지식 베이�
 핵심 목표는 세 가지다.
 
 - 면접에서 자주 나오는 주장만 외우는 것이 아니라, 그 주장을 방어할 수 있는 정의, 전제, 예외, trade-off까지 같이 학습한다.
-- `StudyVault/` 에서 개념 노트와 연습 문제를 만들고, `anki/` 에서 cloze 카드로 압축해 복습 루프를 짧게 만든다.
+- `StudyVault/` 에서 개념 노트와 연습 문제를 만들고, `Anki/` 에서 cloze 카드로 압축해 복습 루프를 짧게 만든다.
 - 카드 품질을 "시니어 개발자 앞에서 설명 가능한가?" 기준으로 유지한다.
 
 ## Why This Repo Exists
@@ -20,7 +20,7 @@ Google, Meta, Naver 급 면접을 준비하는 EECS 관점의 CS 지식 베이�
 
 ```text
 .
-├── anki/                  # Obsidian to Anki로 내보내는 최종 카드
+├── Anki/                  # Obsidian to Anki로 내보내는 최종 카드
 │   ├── Networking.md
 │   ├── Database.md
 │   ├── Kafka.md
@@ -40,7 +40,7 @@ Google, Meta, Naver 급 면접을 준비하는 EECS 관점의 CS 지식 베이�
 
 ### 1. Author In Obsidian
 
-`anki/*.md` 파일은 Obsidian 안에서 관리하는 cloze 카드다. 각 파일은 아래 규약을 따른다.
+`Anki/*.md` 파일은 Obsidian 안에서 관리하는 cloze 카드다. 각 파일은 아래 규약을 따른다.
 
 ```md
 ---
@@ -72,7 +72,7 @@ Kafka는 {1:고성능 분산 메시지 스트리밍 플랫폼}이다.
 
 ### 3. Convert Practice To Anki
 
-`StudyVault/*/Practice-*.md` 를 `anki/` 로 병합할 때는 핵심만 cloze로 압축한다.
+`StudyVault/*/Practice-*.md` 를 `Anki/` 로 병합할 때는 핵심만 cloze로 압축한다.
 
 - 굵은 텍스트와 핵심 수치만 블랭크 처리
 - 비슷한 질문은 병합
@@ -131,11 +131,11 @@ Kafka는 {1:고성능 분산 메시지 스트리밍 플랫폼}이다.
 
 대표 파일:
 
-- `anki/Kafka.md`
-- `anki/MSA(MicroServices Architecture).md`
-- `anki/Networking.md`
-- `anki/Database.md`
-- `anki/Spring/Spring IoC-DI.md`
+- `Anki/Kafka.md`
+- `Anki/MSA(MicroServices Architecture).md`
+- `Anki/Networking.md`
+- `Anki/Database.md`
+- `Anki/Spring/Spring IoC-DI.md`
 - `StudyVault/06-시스템설계/`
 - `StudyVault/17-분산시스템패턴/`
 
@@ -145,7 +145,7 @@ Kafka는 {1:고성능 분산 메시지 스트리밍 플랫폼}이다.
 
 - `tutor-setup`: 원문 자료를 `StudyVault/` 로 구조화
 - `tutor`: 개념 단위 퀴즈와 약점 추적
-- `tutor-anki`: `Practice-*.md` 를 `anki/` 카드로 병합
+- `tutor-anki`: `Practice-*.md` 를 `Anki/` 카드로 병합
 
 Codex에서는 `.codex/skills/` 가 `.claude/skills/` 원본을 심볼릭 링크로 참조한다. 새 스킬을 추가할 때도 같은 방식으로 맞춘다.
 
